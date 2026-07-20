@@ -1,0 +1,17 @@
+name: test-ask
+slug: test-ask
+repository:
+  url: https://github.com/trang-acceleratedata/test-monitoring.git
+  fullName: trang-acceleratedata/test-monitoring
+  organization: trang-acceleratedata
+  name: test-monitoring
+  installationId: 0
+  defaultBranch: main
+prodManifestPath: prod-manifest
+destination:
+  type: duckdb
+  defaultSchema: main
+domain:
+  path: /home/trangtnt/worktrees/feature/vd-3438-update-ask_user_question-to-claude-askuserquestion-parity/data/domains/test-ask/test-ask.duckdb
+  database: ''
+  schema: main
